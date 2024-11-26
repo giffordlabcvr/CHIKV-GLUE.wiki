@@ -13,6 +13,8 @@
 2. **[[MLCA Genotyping]]**
 3. **[[Mutation Frequencies]]**
 
+* * * * *
+
 ## GLUE User Guide
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**

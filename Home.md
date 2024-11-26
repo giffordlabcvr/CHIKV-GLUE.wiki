@@ -3,9 +3,9 @@ CHIKV-GLUE Wiki: Home Page
 
 **Welcome to the CHIKV-GLUE User Guide!**
 
-**CHIKV-GLUE** is an open resource supporting comparative genomic analysis of West Nile virus (CHIKV), developed using the **[GLUE software framework](https://github.com/giffordlabcvr/gluetools)**.
+**CHIKV-GLUE** is an open resource supporting comparative genomic analysis of Chikungunya virus (CHIKV), developed using the **[GLUE software framework](https://github.com/giffordlabcvr/gluetools)**.
 
-**West Nile virus (CHIKV)** is a mosquito-borne RNA virus from the *Flaviviridae* family, primarily transmitted to humans through the bite of *Culex* mosquitoes. Birds serve as the main reservoir for the virus, with occasional spillover to humans and other mammals, particularly horses, acting as dead-end hosts. First identified in Uganda in 1937, CHIKV has since spread globally, with significant outbreaks occurring in North America, Europe, and parts of the Middle East. While most human infections are asymptomatic or cause mild flu-like symptoms, a small percentage of cases develop into severe neuroinvasive diseases such as encephalitis, meningitis, or acute flaccid paralysis, particularly in older adults or those with weakened immune systems.
+
 
 **GLUE** is an open, integrated software toolkit designed for storing and interpreting sequence data. It supports the creation of bespoke projects that incorporate essential data items for comparative genomic analysis, such as sequences, multiple sequence alignments, genome feature annotations, and other associated data. Projects are loaded into the GLUE "engine," forming a relational database that represents the semantic relationships between data items. This foundation supports systematic comparative analyses and the development of sequence-based resources.
 

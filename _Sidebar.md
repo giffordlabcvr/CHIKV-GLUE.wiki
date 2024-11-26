@@ -7,6 +7,12 @@
 5. **[Docker Installation](https://github.com/giffordlabcvr/CHIKV-GLUE/wiki/Docker-Installation)**
 6. **[Usage](https://github.com/giffordlabcvr/CHIKV-GLUE/wiki/Usage-Overview)**
 
+## CHIKV-GLUE
+
+1. **[[Project Data]]**
+2. **[[MLCA Genotyping]]**
+3. **[[Mutation Frequencies]]**
+
 ## GLUE Concepts
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**

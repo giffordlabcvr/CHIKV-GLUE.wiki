@@ -27,7 +27,7 @@ Nuccore Sequences
 
 CHIKV-GLUE contains a regularly updated set of CHIKV sequences downloaded from NCBI Nucleotide (GenBank), under the source "ncbi-curated." 
 
-These sequences are linked to standardized [metadata](#) extracted from GenBank XML using GLUE's `GenbankXmlPopulator` module.
+These sequences are linked to standardized metadata extracted from GenBank XML using GLUE's `GenbankXmlPopulator` module.
 
 * * * * *
 

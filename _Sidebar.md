@@ -1,13 +1,13 @@
 ## Overview & Installation
 
-1. **[Home](https://github.com/giffordlabcvr/CHIKV-GLUE/wiki)**
+1. **[Home](https://github.com/giffordlabcvr/BTV-GLUE/wiki)**
 2. **[[Background]]**
 3. **[[Requirements]]**
-4. **[Native Installation](https://github.com/giffordlabcvr/CHIKV-GLUE/wiki/Native-Installation)**
-5. **[Docker Installation](https://github.com/giffordlabcvr/CHIKV-GLUE/wiki/Docker-Installation)**
-6. **[Usage](https://github.com/giffordlabcvr/CHIKV-GLUE/wiki/Usage-Overview)**
+4. **[Native Installation](https://github.com/giffordlabcvr/BTV-GLUE/wiki/Native-Installation)**
+5. **[Docker Installation](https://github.com/giffordlabcvr/BTV-GLUE/wiki/Docker-Installation)**
+6. **[Usage](https://github.com/giffordlabcvr/BTV-GLUE/wiki/Usage-Overview)**
 
-## CHIKV-GLUE
+## BTV-GLUE
 
 1. **[[Project Data]]**
 2. **[[MLCA Genotyping]]**

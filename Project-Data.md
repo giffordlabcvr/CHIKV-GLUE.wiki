@@ -1,18 +1,49 @@
-## Background
+Genome-Length Reference Sequences
+---------------------------------
 
-Chikungunya virus (CHIKV) is a mosquito-borne RNA virus from the *Togaviridae* family, primarily transmitted to humans by *Aedes aegypti* and *Aedes albopictus* mosquitoes. First identified during an outbreak in Tanzania in 1952, CHIKV is now globally distributed, with significant outbreaks in Africa, Asia, the Americas, and Europe. Chikungunya fever, the disease caused by CHIKV, is characterized by sudden onset of fever, severe joint pain, muscle aches, rash, and headache. While the disease is rarely fatal, joint pain can persist for months or even years in some cases, severely affecting the quality of life for those affected.
+The CHIKV extension layer includes a set of genome-length CHIKV reference sequences from NCBI Nucleotide, in a source called "ncbi-refseqs-eiav."
 
-The virus's ability to spread rapidly in areas where its mosquito vectors are present has led to recurring outbreaks in tropical and subtropical regions. There is no specific antiviral treatment or licensed vaccine for chikungunya, so public health efforts focus on vector control, personal protective measures, and early detection to reduce the spread of the virus and mitigate outbreaks.
+Details for each isolate and sequence can be found in the accompanying [data file](https://github.com/giffordlabcvr/CHIKV-GLUE/blob/main/tabular/extension/eiav/eiav-refseqs.tsv).
 
-Research is ongoing to develop vaccines and therapeutics, as well as to better understand the mechanisms behind the virus's persistent joint symptoms.
+A reference phylogeny was generated using maximum likelihood phylogenetic reconstruction, implemented in RAXML. An annotated phylogeny **[PDF](https://github.com/giffordlabcvr/CHIKV-GLUE/blob/main/trees/internal/eiavReferencePhylogenyMidpointRerooted.tree.pdf)** is provided in this repository.
 
-* * * * * 
+The reference phylogeny defines the following genotypes and subtypes:
 
-## Scope & History
+-   **Genotype American**: 
+-   **Genotype Asian**: 
+-   **Genotype European**
 
-CHIKV-GLUE provides a broad foundation for comparative genomics studies of **chikungunya virus (CHIKV)**. Its development was initiated at [CERI](https://ceri.org.za/) in September 2023 and a mature version of the project was published 2 months later.  
+* * * * *
 
+Sequence Metadata
+-----------------
 
-<br>
+Additionally, this CHIKV extension layer includes comprehensive metadata linked to each CHIKV sequence. Metadata categories include:
+
+-   Sequence information (length, publication date)
+-   Taxonomic data (genotype, subtype)
+-   Isolate data (host species, sampling date, location, isolation source)
+
+* * * * *
+
+Nuccore Sequences
+-----------------
+
+The CHIKV extension layer contains a regularly updated set of CHIKV sequences downloaded from NCBI Nucleotide (GenBank), under the source "ncbi-nuccore-eiav." This set excludes the genome-length references listed above.
+
+These sequences are linked to standardized [metadata](#) extracted from GenBank XML using GLUE's `GenbankXmlPopulator` module. In cases where isolate data are missing from GenBank entries, we have supplemented these fields with values obtained through our CHIKV origins investigation. Missing data are added to the Lentivirus-GLUE database using GLUE's `textFilePopulator` module, configured in this [XML file](https://github.com/giffordlabcvr/CHIKV-GLUE/blob/main/modules/build/extension/eiav/sideDataImporterSrlv.xml).
+
+Genotype and subtype assignments for all nuccore sequences, previously calculated using a maximum likelihood-based [genotyping tool](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/CHIKV-Genotyping-Tools) provided with this extension, are also imported from a [tabular file](https://github.com/giffordlabcvr/CHIKV-GLUE/blob/main/tabular/extension/eiav/eiav-mlca-results.tsv).
+
+* * * * *
+
+Alignment Tree
+--------------
+
+This extension layer establishes a dedicated alignment tree, rooted on bovine viruses, complementing the genus-level alignment tree created during the Lentivirus-GLUE build.
+
+The alignment tree defines three clade categories:
+
+1.  **Genotype**: 
 
 * * * * *

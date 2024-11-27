@@ -3,11 +3,11 @@ Genome-Length Reference Sequences
 
 The CHIKV extension layer includes a set of genome-length CHIKV reference sequences from NCBI Nucleotide, in a source called "ncbi-refseqs."
 
-The following EIAV genotypes are recognised:
+The following CHIKV genotypes are recognised:
 
--   **Genotype American**: 
+-   **Genotype West African**: 
 -   **Genotype Asian**: 
--   **Genotype European**
+-   **Genotype ECSA**
 
 * * * * *
 

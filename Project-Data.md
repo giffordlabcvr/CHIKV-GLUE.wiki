@@ -1,13 +1,9 @@
 Genome-Length Reference Sequences
 ---------------------------------
 
-The CHIKV extension layer includes a set of genome-length CHIKV reference sequences from NCBI Nucleotide, in a source called "ncbi-refseqs-eiav."
+The CHIKV extension layer includes a set of genome-length CHIKV reference sequences from NCBI Nucleotide, in a source called "ncbi-refseqs."
 
-Details for each isolate and sequence can be found in the accompanying [data file](https://github.com/giffordlabcvr/CHIKV-GLUE/blob/main/tabular/extension/eiav/eiav-refseqs.tsv).
-
-A reference phylogeny was generated using maximum likelihood phylogenetic reconstruction, implemented in RAXML. An annotated phylogeny **[PDF](https://github.com/giffordlabcvr/CHIKV-GLUE/blob/main/trees/internal/eiavReferencePhylogenyMidpointRerooted.tree.pdf)** is provided in this repository.
-
-The reference phylogeny defines the following genotypes and subtypes:
+The following EIAV genotypes are recognised:
 
 -   **Genotype American**: 
 -   **Genotype Asian**: 

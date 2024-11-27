@@ -33,7 +33,7 @@ GLUE> project chikv module chikvMaxLikelihoodGenotyper genotype file -f path/to/
 ```
 
 
-### The MLCA Algorithm
+## The MLCA Algorithm
 
 The MLCA algorithm operates in three stages: alignment, placement, and neighbor-weighting. Each stage plays a crucial role in accurately assigning query sequences to predefined clades.
 

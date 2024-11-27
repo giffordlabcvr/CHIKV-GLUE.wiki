@@ -29,21 +29,14 @@ Additionally, this CHIKV extension layer includes comprehensive metadata linked 
 Nuccore Sequences
 -----------------
 
-The CHIKV extension layer contains a regularly updated set of CHIKV sequences downloaded from NCBI Nucleotide (GenBank), under the source "ncbi-nuccore-eiav." This set excludes the genome-length references listed above.
+CHIKV-GLUE contains a regularly updated set of CHIKV sequences downloaded from NCBI Nucleotide (GenBank), under the source "ncbi-curated." 
 
-These sequences are linked to standardized [metadata](#) extracted from GenBank XML using GLUE's `GenbankXmlPopulator` module. In cases where isolate data are missing from GenBank entries, we have supplemented these fields with values obtained through our CHIKV origins investigation. Missing data are added to the Lentivirus-GLUE database using GLUE's `textFilePopulator` module, configured in this [XML file](https://github.com/giffordlabcvr/CHIKV-GLUE/blob/main/modules/build/extension/eiav/sideDataImporterSrlv.xml).
-
-Genotype and subtype assignments for all nuccore sequences, previously calculated using a maximum likelihood-based [genotyping tool](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/CHIKV-Genotyping-Tools) provided with this extension, are also imported from a [tabular file](https://github.com/giffordlabcvr/CHIKV-GLUE/blob/main/tabular/extension/eiav/eiav-mlca-results.tsv).
+These sequences are linked to standardized [metadata](#) extracted from GenBank XML using GLUE's `GenbankXmlPopulator` module.
 
 * * * * *
 
 Alignment Tree
 --------------
 
-This extension layer establishes a dedicated alignment tree, rooted on bovine viruses, complementing the genus-level alignment tree created during the Lentivirus-GLUE build.
-
-The alignment tree defines three clade categories:
-
-1.  **Genotype**: 
 
 * * * * *

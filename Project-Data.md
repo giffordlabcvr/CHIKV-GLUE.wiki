@@ -29,10 +29,6 @@ CHIKV-GLUE contains a regularly updated set of CHIKV sequences downloaded from N
 
 These sequences are linked to standardized metadata extracted from GenBank XML using GLUE's `GenbankXmlPopulator` module.
 
-* * * * *
-
-Alignment Tree
---------------
 
 
 * * * * *

@@ -32,7 +32,7 @@ Create and start the `gluetools-mysql` container:
 docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:latest
 ```
 > [!NOTE]
-> The container was started in detached mode, and will run in the background as a daemon.  This will provide GLUE with its persistent database storage inbetween GLUE sessions.
+> The container was started in detached mode, and will run in the background as a daemon.  This will provide GLUE with its persistent database storage between GLUE sessions.
 
 ### 3\. Install the CHIKV-GLUE Project
 
